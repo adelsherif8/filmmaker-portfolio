@@ -3,7 +3,7 @@ export const en = {
 
   nav: {
     about: 'About', writing: 'Writing', films: 'Work', credits: 'Credits',
-    training: 'Training', contact: 'Contact', placidShoot: 'Placid Shoot', craft: 'Craft',
+    training: 'Training', contact: 'Contact', placidShoot: 'Placid Shoot', craft: 'Craft', journal: 'Journal',
   },
 
 
@@ -111,7 +111,7 @@ export const ar = {
 
   nav: {
     about: 'من أنا', writing: 'الكتابة', films: 'الأعمال', credits: 'الاعتمادات',
-    training: 'التدريب', contact: 'تواصل', placidShoot: 'جلسة Placid', craft: 'الحرفة',
+    training: 'التدريب', contact: 'تواصل', placidShoot: 'جلسة Placid', craft: 'الحرفة', journal: 'المدونة',
   },
 
 

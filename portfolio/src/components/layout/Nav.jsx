@@ -40,6 +40,9 @@ export default function Nav() {
           </li>
         ))}
         <li>
+          <a href="/blog/">{t.nav.journal}</a>
+        </li>
+        <li>
           <a href="/cv.html" target="_blank" rel="noopener noreferrer" className={s.cvLink}>
             <i className="fa-solid fa-file-lines" /> {t.hero.cv}
           </a>
